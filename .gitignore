@@ -2,4 +2,4 @@
 *.ez
 /build
 erl_crash.dump
-src/advent_of_code_2026/input.txt
+src/advent_of_code_2026/input_*.txt
