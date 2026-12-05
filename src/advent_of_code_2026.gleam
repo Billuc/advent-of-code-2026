@@ -2,6 +2,7 @@ import advent_of_code_2026/day1
 import advent_of_code_2026/day2
 import advent_of_code_2026/day3
 import advent_of_code_2026/day4
+import advent_of_code_2026/day5
 import gleam/int
 import gleam/io
 import gleam/list
@@ -41,8 +42,8 @@ pub fn main() -> Nil {
   let result = day3.day3_part1(input)
   io.println("Part 1 : " <> result |> int.to_string)
 
-  let result = day3.day3_part2(input)
-  io.println("Part 2 : " <> result |> int.to_string)
+  //let result = day3.day3_part2(input)
+  //io.println("Part 2 : " <> result |> int.to_string)
 
   io.println("\n=== DAY 4 ===")
   let assert Ok(input) =
@@ -51,5 +52,14 @@ pub fn main() -> Nil {
   io.println("Part 1 : " <> result |> int.to_string)
 
   let assert Ok(result) = day4.day4_part2(input)
+  io.println("Part 2 : " <> result |> int.to_string)
+
+  io.println("\n=== DAY 5 ===")
+  let assert Ok(input) =
+    simplifile.read("./src/advent_of_code_2026/input_day5.txt")
+  let result = day5.day5_part1(input)
+  io.println("Part 1 : " <> result |> int.to_string)
+
+  let result = day5.day5_part2(input)
   io.println("Part 2 : " <> result |> int.to_string)
 }
