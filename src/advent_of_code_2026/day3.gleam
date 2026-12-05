@@ -172,7 +172,7 @@ fn count_rotated_squares(grid: TreeGrid) -> Int {
   use acc, tree <- list.fold(grid.trees, 0)
 
   use acc, dx <- int.range(1, grid.rows - tree.row, acc)
-  use acc, dy <- int.range(0, grid.columns - tree.col, acc)
+  use acc, dy <- int.range(0, grid.columns - dx, acc)
 
   case has_rotated_square_of_size(grid.repartition, tree, dx, dy) {
     True -> acc + 1
